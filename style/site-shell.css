@@ -1,0 +1,10 @@
+:root {
+  scroll-padding-top: 172px;
+}
+
+body > .allcontain:first-of-type {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #fff;
+}

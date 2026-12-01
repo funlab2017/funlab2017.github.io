@@ -245,8 +245,6 @@ float: right;
 	text-transform: capitalize;
 }
 .content p {
-	color: black;
-  font-size: 16px;
 	margin-bottom: 50px;
 }
 .content > ul {
@@ -255,7 +253,6 @@ float: right;
 }
 .content > ul > li {
 	margin: 20px 40px;
-	font-size: 16px;
 }
 
 

@@ -229,42 +229,48 @@ float: right;
 
 
 /* ------------------------ Content -----------------*/
-.content{
-	background: url(../FUNLAB-image/icon/bg-content.jpg);
-	margin: 0 auto;
-	overflow: hidden;
-	padding: 10px 20px;
-	width: 950px;
-}
-.content > ul > div{
-  margin: 25px;
-	display: inline-block;
-	height: 50px;
-	width: 400px;
-	background-color: #CCE3FC;
-	padding: 15px;
-	vertical-align: middle;
-	text-align: center;
-	font-family: 'alexa-std';
-	font-size: 16px;
-	font-weight: 700;
+.activity-gallery {
+  display: grid;
+  gap: 48px;
+  width: 950px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 30px clamp(16px, 5vw, 45px) 50px;
+  background: url(../FUNLAB-image/icon/bg-content.jpg);
 }
 
-.content > ul {
-	padding: 0;
-	margin-bottom: 700px;
-	display: flex;
-	flex-wrap: wrap;
+.activity-section > .content-heading {
+  margin: 0 0 24px;
+  text-align: center;
 }
-.content > ul >li{
-	display: flex;
-	width: 400px;
-	margin: 25px;
-	align-items: center;
+
+.activity-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr));
+  gap: 28px 24px;
 }
-.content > ul > li > img{
-	width: 300px;
-	height: 200px;
+
+.activity-photo {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+}
+
+.activity-photo > figcaption {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.activity-photo > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background-color: rgba(255, 255, 255, 0.35);
 }
 
 /* ------------------------ Footer -----------------*/

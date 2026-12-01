@@ -1,0 +1,11 @@
+.content-heading {
+  color: #97aeb3;
+  font-size: 24px;
+  font-weight: normal;
+  text-transform: capitalize;
+}
+
+.content-copy {
+  color: #767676;
+  line-height: 30px;
+}
