@@ -277,6 +277,60 @@ float: right;
 	margin-bottom: 10px;
 }
 
+@media (max-width: 949px) {
+	.content {
+		padding-inline: clamp(16px, 4vw, 40px);
+		overflow-wrap: anywhere;
+	}
+
+	.content > h2 {
+		max-width: 100%;
+	}
+}
+
+@media (max-width: 767px) {
+	.content {
+		padding-bottom: 56px;
+	}
+
+	.content > .title {
+		margin: 12px 0;
+		padding: 0;
+		line-height: 1.2;
+	}
+
+	.content > p,
+	.content > ul > li {
+		line-height: 1.65;
+	}
+
+	.content > ul {
+		padding-inline-start: 1.35em;
+	}
+
+	.content img {
+		display: block;
+		float: none;
+		width: auto;
+		max-width: 100%;
+		height: auto;
+		max-height: 200px;
+		margin: 0 0 14px;
+	}
+
+	.content > h2 {
+		margin-top: 28px;
+		font-size: 21px;
+	}
+
+	.content > a[href],
+	.content > p:first-of-type a[href] {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+	}
+}
+
 /* ------------------------ Footer -----------------*/
 .footer {
 	height: 50px;

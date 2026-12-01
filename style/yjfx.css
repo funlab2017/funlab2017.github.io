@@ -270,6 +270,53 @@ float: right;
 	font-size: 16px;
 	line-height: 30px;
 }
+@media (max-width: 949px) {
+  .content {
+    padding: 16px clamp(16px, 4vw, 32px) 28px;
+    overflow-wrap: anywhere;
+  }
+
+  .content > ul:first-of-type {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 14px;
+    margin-bottom: 20px;
+  }
+
+  .content > ul:first-of-type > li {
+    display: block;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .content > ul:first-of-type > li > a,
+  .content > ul:first-of-type > li > a > img {
+    display: block;
+  }
+
+  .content > ul:first-of-type > li > a > img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+  }
+
+  .content > ul:first-of-type > li > p {
+    padding: 8px 0 0;
+    font-size: clamp(14px, 3.6vw, 16px);
+    line-height: 1.5;
+  }
+
+  .content > ul:not(:first-of-type) > li {
+    display: block;
+    margin: 0 0 16px;
+  }
+
+  .content > ul > li > span {
+    line-height: 1.65;
+  }
+}
+
 /* ------------------------ Footer -----------------*/
 .footer {
 	height: 50px;

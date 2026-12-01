@@ -288,6 +288,50 @@ float: right;
 	white-space: normal;
 	font-size: 16px
 }
+@media (max-width: 949px) {
+	.content {
+		padding-inline: clamp(12px, 3vw, 24px);
+	}
+
+	.content-container {
+		float: none;
+		margin: 0;
+		overflow-wrap: anywhere;
+	}
+
+	.content-container > ul {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, max(132px, 22%)), 1fr));
+		gap: 18px 14px;
+		margin: 0 0 20px;
+		padding: 0;
+		list-style: none;
+	}
+
+	.content-container > ul > li {
+		display: block;
+		min-width: 0;
+		width: auto;
+		margin: 0;
+	}
+
+	.content-container > ul > li > a > img {
+		display: block;
+		width: min(100%, 150px);
+		height: auto;
+		aspect-ratio: 3 / 4;
+		margin: 0 auto;
+		object-fit: contain;
+	}
+
+	.content-container > ul > li > p {
+		width: auto;
+		margin: 8px 0 0;
+		padding: 0;
+		line-height: 1.5;
+	}
+}
+
 .footer {
 	height: 50px;
 	width: 100%;

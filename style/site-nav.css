@@ -103,3 +103,41 @@
     transition: none;
   }
 }
+
+@media (max-width: 600px) {
+  .site-nav {
+    padding: 4px 10px 5px;
+  }
+
+  .site-nav > ul {
+    flex-wrap: wrap;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .site-nav li {
+    flex: 1 1 25%;
+    min-width: 0;
+  }
+
+  .site-nav li + li::before {
+    height: 18px;
+  }
+
+  .site-nav li:nth-child(5)::before {
+    content: none;
+  }
+
+  .site-nav a {
+    padding: 0 4px;
+    font-size: 14px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .site-nav[aria-label="Main navigation"] a {
+    font-size: clamp(12px, 3.2vw, 14px);
+  }
+}

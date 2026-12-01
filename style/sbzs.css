@@ -256,6 +256,26 @@ float: right;
 }
 
 
+@media (max-width: 949px) {
+  .content {
+    padding: 16px clamp(16px, 4vw, 32px) 28px;
+    overflow-wrap: anywhere;
+  }
+
+  .content > p {
+    margin-bottom: 18px;
+  }
+
+  .content > ul {
+    margin-bottom: 0;
+    padding-inline-start: 1.35em;
+  }
+
+  .content > ul > li {
+    margin: 0 0 12px;
+  }
+}
+
 /* ------------------------ Footer -----------------*/
 .footer {
 	height: 50px;

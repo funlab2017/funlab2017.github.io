@@ -8,3 +8,41 @@ body > .allcontain:first-of-type {
   z-index: 10;
   background-color: #fff;
 }
+
+body > .content {
+  max-width: 100%;
+}
+
+@media (max-width: 767px) {
+  :root {
+    scroll-padding-top: 136px;
+  }
+
+  body > .allcontain:first-of-type > .header {
+    display: grid;
+    place-items: center;
+    height: 64px;
+    background-size: 100% 100%;
+  }
+
+  body > .allcontain:first-of-type .header-container {
+    width: min(55vw, 196px);
+    height: auto;
+  }
+
+  body > .allcontain:first-of-type .logo {
+    display: block;
+    position: static;
+    max-width: 100%;
+    max-height: 52px;
+    padding: 0;
+    object-fit: contain;
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    scroll-padding-top: 170px;
+  }
+}

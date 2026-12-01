@@ -260,6 +260,20 @@ float: right;
 	color: #767676;
 }
 
+@media (max-width: 949px) {
+  .content {
+    padding: 16px clamp(16px, 4vw, 32px) 28px;
+    overflow-wrap: anywhere;
+  }
+
+  .content > ul > li {
+    display: block;
+    margin: 0 0 16px;
+    padding: 0;
+    line-height: 1.65;
+  }
+}
+
 /* ------------------------ Footer -----------------*/
 .footer {
 	height: 50px;
